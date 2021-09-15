@@ -1,6 +1,6 @@
 Meeting Notes
 - CS
-  - [MOM 1](https://github.com/SANDBOX-COPRS/Examples/wiki/dezd)
+  - [2019-05-29-SPRINT-2-REVIEW-&-RETROSPECTIVE---SPRINT-3-PLANNING](https://github.com/SANDBOX-COPRS/Examples/wiki/2019-05-29-SPRINT-2-REVIEW-&-RETROSPECTIVE---SPRINT-3-PLANNING)
   - MOM 2
 - WERUM 
   - MOM 1
